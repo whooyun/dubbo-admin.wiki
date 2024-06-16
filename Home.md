@@ -14,3 +14,7 @@
 
 **dubbo-admin-ui 运行命令**  
 `npm run dev `
+
+**访问端口**  
+* dubbo-admin-server 38080,可自行修改  
+* dubbo-admin-ui 38082,可自行修改  
